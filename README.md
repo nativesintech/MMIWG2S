@@ -8,7 +8,7 @@
 
 
 ## Project
-Our goal is to bring awareness to MMIW through the use of augmented reality face meshing technology. Users will learn about MMIW and then be able to take a picture with the iconic red hand over their face. They will then be able to share that picture with whatever social media or device they choose.  
+Our goal is to bring awareness to the Missing and Murdered Indigenous Women movement (MMIW) through the use of augmented reality face meshing technology. Users will learn about MMIW and then be able to take a picture with the iconic red hand over their face. They will then be able to share that picture with whatever social media or device they choose.  
 [Project Specs](PROJECT_SPECS.md)
 
 ### Contributors (In joining order)
